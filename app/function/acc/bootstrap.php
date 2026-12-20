@@ -2,6 +2,7 @@
 /** Bootstrap chung cho các trang/ajax của module Shop Acc. */
 require_once($_SERVER['DOCUMENT_ROOT'] . '/config/Database.php');
 require_once __DIR__ . '/AccModel.php';
+require_once __DIR__ . '/partials.php';
 
 function acc_is_login(): bool
 {
@@ -37,23 +38,6 @@ function acc_same_origin(): void
 }
 
 function acc_e($v): string { return htmlspecialchars((string)$v, ENT_QUOTES, 'UTF-8'); }
-
-/** Mở trang với khung WusTeam (head + nav). */
-function acc_page_start(string $title, string $desc = ''): void
-{
-    global $TD, $thanhdieudb, $user, $taikhoan, $isLogin, $databaseWs, $domain, $website_domain, $current_url, $totals, $plans, $transfer, $images_plans, $title_plans;
-    $GLOBALS['options_header'] = ['title' => $title . ' | ' . $TD->Setting('name-site'), 'description' => $desc ?: $TD->Setting('description')];
-    require_once($_SERVER['DOCUMENT_ROOT'] . '/include/head.php');
-    echo '<link rel="stylesheet" href="/' . __CSS__ . '/acc.css?v=' . filemtime($_SERVER['DOCUMENT_ROOT'] . '/' . __CSS__ . '/acc.css') . '">';
-    require_once($_SERVER['DOCUMENT_ROOT'] . '/include/nav.php');
-}
-
-function acc_page_end(): void
-{
-    global $TD, $thanhdieudb, $user, $taikhoan, $isLogin, $databaseWs, $domain, $website_domain, $current_url, $transfer, $plans;
-    echo '<script src="/' . __JS__ . '/acc.js?v=' . filemtime($_SERVER['DOCUMENT_ROOT'] . '/' . __JS__ . '/acc.js') . '"></script>';
-    require_once($_SERVER['DOCUMENT_ROOT'] . '/include/foot.php');
-}
 
 function acc_tabs(string $active): void
 {
