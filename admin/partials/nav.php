@@ -99,6 +99,44 @@
                     <span class="nk-menu-text">Duyệt Đơn Xác Minh <span data-bs-toggle="tooltip" title="Hiện có <?=$totals->VerifyPending()?> đơn tố cáo đang chờ cần xử lý." class="badge badge-dim rounded-pill bg-<?=($totals->VerifyPending()==0?'success':'warning')?>"><?=$totals->VerifyPending()?></span></span>
                 </a>
             </li>
+            <li class="nk-menu-item has-sub accshop">
+                <a href="#" class="nk-menu-link nk-menu-toggle">
+                    <span class="nk-menu-icon"><i class="ri-store-2-line fs-16px"></i></span>
+                    <span class="nk-menu-text">Shop Acc</span>
+                </a>
+                <ul class="nk-menu-sub td-accshop">
+                    <li class="nk-menu-item">
+                        <a href="<?=(new AdminURL())->Path()?>/acc/shops" class="nk-menu-link">
+                            <span class="nk-menu-text"><i class="ri-store-3-line"></i> Gian Hàng</span>
+                        </a>
+                    </li>
+                    <li class="nk-menu-item">
+                        <a href="<?=(new AdminURL())->Path()?>/acc/accounts" class="nk-menu-link">
+                            <span class="nk-menu-text"><i class="ri-gamepad-line"></i> Tài Khoản Game</span>
+                        </a>
+                    </li>
+                    <li class="nk-menu-item">
+                        <a href="<?=(new AdminURL())->Path()?>/acc/orders" class="nk-menu-link">
+                            <span class="nk-menu-text"><i class="ri-receipt-line"></i> Đơn Hàng</span>
+                        </a>
+                    </li>
+                    <li class="nk-menu-item">
+                        <a href="<?=(new AdminURL())->Path()?>/acc/withdraws" class="nk-menu-link">
+                            <span class="nk-menu-text"><i class="ri-bank-card-line"></i> Yêu Cầu Rút Tiền</span>
+                        </a>
+                    </li>
+                    <li class="nk-menu-item">
+                        <a href="<?=(new AdminURL())->Path()?>/acc/cards" class="nk-menu-link">
+                            <span class="nk-menu-text"><i class="ri-sim-card-line"></i> Duyệt Thẻ Cào</span>
+                        </a>
+                    </li>
+                    <li class="nk-menu-item">
+                        <a href="<?=(new AdminURL())->Path()?>/acc/settings" class="nk-menu-link">
+                            <span class="nk-menu-text"><i class="ri-tools-line"></i> Cấu Hình Shop Acc</span>
+                        </a>
+                    </li>
+                </ul>
+            </li>
             <li class="nk-menu-item has-sub bank">
                 <a href="#" class="nk-menu-link nk-menu-toggle">
                     <span class="nk-menu-icon">
