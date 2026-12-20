@@ -1,0 +1,17 @@
+# secrets / runtime
+.env
+.dev.vars
+install.lock
+error_log
+*.log
+.runtime/
+node_modules/
+# user-generated uploads (giữ thư mục bằng .gitkeep)
+public/src/vtd/img/uploads/*
+!public/src/vtd/img/uploads/.gitkeep
+public/uploads/*
+!public/uploads/.gitkeep
+public/src/vtd/img/users/*
+!public/src/vtd/img/users/avatar-default.jpg
+!public/src/vtd/img/users/anh-bia
+public/cache/*.json
