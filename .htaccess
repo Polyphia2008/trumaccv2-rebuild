@@ -50,6 +50,20 @@ RewriteRule ^api/qr-code$ /app/api/qr-code.php [L]
 RewriteRule ^api/find-info-facebook$ /app/api/find-info-facebook.php [L]
 RewriteRule ^api/cham-ngon$ /app/api/cham-ngon.php [L]
 #==============================#
+# Assign Shop Acc (module trumacc)
+RewriteRule ^shop-acc/?$ /layout/Acc/index.php [L]
+RewriteRule ^shop-acc/don-hang/?$ /layout/Acc/orders.php [L]
+RewriteRule ^shop-acc/acc/([A-Za-z0-9]+)/?$ /layout/Acc/detail.php [L]
+RewriteRule ^shop-acc/shop/([0-9]+)/?$ /layout/Acc/shop.php [L]
+RewriteRule ^shop-acc/([a-z0-9-]+)/?$ /layout/Acc/game.php [L]
+RewriteRule ^nap-tien/?$ /layout/Acc/topup.php [L]
+RewriteRule ^seller/?$ /layout/Acc/seller.php [L]
+RewriteRule ^seller/(acc|them-acc|don-ban|khuyen-mai|rut-tien|cai-dat)/?$ /layout/Acc/seller.php [L]
+RewriteRule ^seller/them-acc/([a-z0-9-]+)/?$ /layout/Acc/seller.php [L]
+RewriteRule ^seller/sua-acc/([0-9]+)/?$ /layout/Acc/seller.php [L]
+RewriteRule ^ajax/acc/global$ /app/ajax/acc/global.acc.php [L]
+RewriteRule ^admin/acc/(shops|accounts|orders|withdraws|settings)/?$ /admin/acc.php [L]
+#==============================#
 # Assign Admin
 RewriteRule ^admin/auth/login$ /admin/auth/login.php [L]
 RewriteRule ^admin/auth/logout$ /admin/auth/logout.php [L]
