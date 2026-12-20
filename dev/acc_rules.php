@@ -12,6 +12,5 @@ return [
   '~^/seller/them-acc/([a-z0-9-]+)/?$~' => '/layout/Acc/seller.php',
   '~^/seller/sua-acc/([0-9]+)/?$~' => '/layout/Acc/seller.php',
   '~^/ajax/acc/global$~' => '/app/ajax/acc/global.acc.php',
-  '~^/admin/acc/(shops|accounts|orders|withdraws|settings)/?$~' => '/admin/acc.php',
-  '~^/call-back/acc-card$~' => '/app/function/callback/acc-card.php',
+  '~^/admin/acc/(shops|accounts|orders|withdraws|cards|settings)/?$~' => '/admin/acc.php',
 ];

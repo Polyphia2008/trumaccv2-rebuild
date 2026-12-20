@@ -62,7 +62,7 @@ RewriteRule ^seller/(acc|them-acc|don-ban|khuyen-mai|rut-tien|cai-dat)/?$ /layou
 RewriteRule ^seller/them-acc/([a-z0-9-]+)/?$ /layout/Acc/seller.php [L]
 RewriteRule ^seller/sua-acc/([0-9]+)/?$ /layout/Acc/seller.php [L]
 RewriteRule ^ajax/acc/global$ /app/ajax/acc/global.acc.php [L]
-RewriteRule ^admin/acc/(shops|accounts|orders|withdraws|settings)/?$ /admin/acc.php [L]
+RewriteRule ^admin/acc/(shops|accounts|orders|withdraws|cards|settings)/?$ /admin/acc.php [L]
 #==============================#
 # Assign Admin
 RewriteRule ^admin/auth/login$ /admin/auth/login.php [L]
