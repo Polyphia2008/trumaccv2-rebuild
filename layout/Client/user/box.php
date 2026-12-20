@@ -158,6 +158,12 @@
                         <div class="c-green">Đăng Sản Phẩm</div>
                     </a>
                     <?php endif; ?>
+                    <a href="/shop-acc">
+                        <div class="badg mb6 toggle-radius c-yellow">
+                            <i class="ri-store-2-line"></i>
+                        </div>
+                        <div class="c-yellow">Shop Acc</div>
+                    </a>
                     <a href="javascript:;" class="modal_signout">
                         <div class="badg mb6 toggle-radius c-red">
                             <i class="ri-logout-circle-r-line"></i>
