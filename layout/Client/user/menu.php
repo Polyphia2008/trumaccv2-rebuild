@@ -21,6 +21,20 @@
         </li>
     </ul>
 </li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children">
+    <a href="/shop-acc"><span class="but c-yellow radius">Shop Acc<badge class="jb-red">NEW</badge></span></a>
+    <ul class="sub-menu">
+        <li class="menu-item menu-item-type-custom menu-item-object-category hk-menu-item">
+            <a href="/shop-acc"><span class="but c-green-2 radius">Mua Acc Game</span></a>
+        </li>
+        <li class="menu-item menu-item-type-custom menu-item-object-category hk-menu-item">
+            <a href="/nap-tien"><span class="but c-blue-2 radius">Nạp Tiền</span></a>
+        </li>
+        <li class="menu-item menu-item-type-custom menu-item-object-category hk-menu-item">
+            <a href="/seller"><span class="but c-purple radius">Gian Hàng Của Tôi</span></a>
+        </li>
+    </ul>
+</li>
 <li class="menu-item menu-item-type-custom menu-item-object-category">
     <a href="/dien-dan"><span class="but c-purple radius">Diễn Đàn<badge class="jb-red">NEW</badge></span></a>
 </li>
